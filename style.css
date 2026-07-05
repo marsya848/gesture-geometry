@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0b0b0b; 
+    color: #f2f2f2; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    letter-spacing: -0.01em;
+}
+
+.container {
+    width: 95%;
+    max-width: 680px;
+    text-align: center;
+    padding: 10px;
+}
+
+h1 {
+    margin: 0 0 4px 0;
+    font-weight: 600;
+    font-size: 1.6rem;
+    color: #ffffff;
+}
+
+.subtitle {
+    color: #666666; 
+    margin: 0 0 25px 0;
+    font-size: 0.85rem;
+}
+
+/* Frame Kamera Utama */
+.ar-container {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    border-radius: 12px; /* Lengkungan sudut yang rapi */
+    overflow: hidden;
+    border: 1px solid #222222; 
+    background: #000000;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+}
+
+/* Video Kamera dibuat sinematik dengan kontras natural */
+#webcam {
+    width: 100%;
+    height: auto;
+    display: block;
+    transform: scaleX(-1);
+    filter: brightness(0.45) contrast(1.1) grayscale(0.2); /* Nuansa hitam-putih abu yang estetik */
+}
+
+/* Canvas overlay di atas video */
+#ar-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+}
+
+/* Badge informasi status jari */
+#finger-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(18, 18, 18, 0.8);
+    border: 1px solid #2d2d2d;
+    backdrop-filter: blur(8px);
+    color: #aeaeae;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    z-index: 10;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}

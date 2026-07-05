@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gesture Geometry Tracking AR</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1> Gesture Geometry Tracking </h1>
+        <p class="subtitle">Gerakkan tanganmu ke kanan/kiri, bentuk dan rumus akan mengikuti!</p>
+
+        <div class="ar-container">
+            <video id="webcam" autoplay playsinline></video>
+            
+            <canvas id="ar-canvas"></canvas>
+            
+            <div id="finger-badge">✋ 0 Jari</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
